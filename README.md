@@ -1,7 +1,7 @@
 
 <div>
 <p align= "center">
-MA Communication Sudent
+**MA Communication Sudent**
 </p>
 </div>
 <div>
@@ -17,9 +17,15 @@ MA Communication Sudent
 ## About me  
  I am a MA student in **Corporate Communication** at *Università degli Studi di Milano*. I moved in the city in September, after my BA graduation in Language Mediation and a specific major in Marketing and Communication.  
 
-My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comunicazione e riposizionamento dei marchi. Il caso Liu Jo.*, explored how the differences in generations lead to a continous evolution in the communication of brands and companies, underlying the social impact on marketing and avertising.  
-<p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="200">
+My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comunicazione e riposizionamento dei marchi. Il caso Liu Jo.*, explored how the differences in generations lead to a continous evolution in the communication of brands and companies, emphasizing the way in which social changes affects marketing, trends and advertising.  
+<p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="150">
 </p> 
+
+## My professional experience 
+I have always been passionate about marketing and communication field, especially for what concerns brand experiences and physical events. That is why I started working as hostess in different type of events, such as trade fairs, conferences, and festivals. 
+
+<p align= "left"> <img src="imgs/Foto hostess.jpeg" alt="Foto Hostess" width= "150"> 
+</p>   
 
 
 
