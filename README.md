@@ -52,7 +52,7 @@ I also did my **6-months curricular internship** at **Liu Jo**, one of the most 
          alt="Foto Liu Jo"
          width="150"
          style="position: absolute; center;">
-
+</div>
 
 
 
