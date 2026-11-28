@@ -1,9 +1,8 @@
 
-<div>
-<p align= "center">
-**MA Communication Student**
-</p>
-</div>
+<p align= "center" **MA Communication Student**></p>
+
+
+
 <div>
 <p align="center">
   <a href="mailto:vittoriagottani2004@gmail.com">vittoriagottani2004@gmail.com</a>
