@@ -1,7 +1,7 @@
 
 <div>
 <p align= "center">
-**MA Communication Sudent**
+**MA Communication Student**
 </p>
 </div>
 <div>
@@ -24,13 +24,17 @@ My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comu
 ## My professional experience 
 I have always been passionate about marketing and communication field, especially for what concerns **brand experiences** and **physical events**. That is why I started working as **hostess** in different type of events, such as trade fairs, conferences, and festivals. 
 
-<div>
-<p align= "left"> <img src="imgs/Foto hostess.jpeg" alt="Foto Hostess" width= "150"> 
-</p>   
-<p align= "center"> <img src= "imgs/Foto Evento Ferrari.jpeg" alt="Foro Ferrari" width= "150"> 
-</p>
-</div>  
+<div style="position: relative; height: 150px;">
+    <img src="imgs/Foto hostess.jpeg"
+         alt="Foto Hostess"
+         width="150"
+         style="position: absolute; left: 0;">
+    <img src="imgs/Foto Evento Ferrari.jpeg"
+         alt="Foto Ferrari"
+         width="150"
+         style="position: absolute; center: 50%; transform: translateX(-50%);">
 
+</div>
 
 
 
