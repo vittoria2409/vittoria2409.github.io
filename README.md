@@ -1,7 +1,7 @@
 
 <div>
 <p align="center">
-**MA Corporate Communication Student**
+<strong>MA Corporate Communication Student**</strong>
 </p>
 </div>
 
