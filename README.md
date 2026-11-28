@@ -45,7 +45,13 @@ In addition to being in touch with people, this job gives me the opportunity to 
 </div>
 
 ## My internship at Liu Jo
-I also did my **6-months curricular internship** at **Liu Jo**, one of the most important Italian fashion companies in the premium sector. I worked in the **Content & Image office** and I was committed in organizing internal collection presentations, shooting sessions, and hotel and travelling of clients. Furthermore, I had the opportunity to take part in the organization and management team of the **Liu Jo ORA event**, held in Milan at Plazzo del Ghiaccio.
+I also did my **6-months curricular internship** at **Liu Jo**, one of the most important Italian fashion companies in the premium sector. I worked in the **Content & Image office** and I was committed in organizing internal collection presentations, shooting sessions, and hotel and travelling of clients. Furthermore, I had the opportunity to take part in the organization and management team of the **Liu Jo ORA event**, held in Milan at Palazzo del Ghiaccio.
+
+<div style="position: relative; height: 150px;">
+    <img src="imgs/Foto Liu Jo Ora.jpeg"
+         alt="Foto Liu Jo"
+         width="150"
+         style="position: absolute; center;">
 
 
 
