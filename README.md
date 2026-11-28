@@ -20,18 +20,20 @@
 ## About me  
  I am a MA student in **Corporate Communication** at *Università degli Studi di Milano*. I moved in the city in September, after my BA graduation in Language Mediation and a specific major in Marketing and Communication.  
 
-My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comunicazione e riposizionamento dei marchi. Il caso Liu Jo.*, explored how the differences in generations lead to a continous evolution in the communication of brands and companies, emphasizing the way in which social changes affects marketing, trends and advertising.  
+My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comunicazione e riposizionamento dei marchi. Il caso Liu Jo.*, explores how the differences in generations lead to a continous evolution in the communication of brands and companies, emphasizing the way in which social changes affects marketing, trends and advertising.  
 <p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="150">
 </p> 
 
 ## My professional experience 
-I have always been passionate about marketing and communication field, especially for what concerns **brand experiences** and **physical events**. That is why I started working as **hostess** in different type of events, such as trade fairs, conferences, and festivals. 
+I have always been passionate about the marketing and communication field, especially for what concerns **brand experiences** and **physical events**. That is why I started working as **hostess** for different type of events, such as trade fairs, conferences, and festivals. Some of the brand who I worked for: **Cartier**, **Ferrari**, **Autotorino**, and **Paris Air Show**. 
+
+In addition to being in touch with people, this job gives me the opportunity to discover more about event management.  
 
 <div style="position: relative; height: 150px;">
     <img src="imgs/Foto hostess.jpeg"
          alt="Foto Hostess"
          width="150"
-         style="position: absolute; left: 0;">
+         style="position: absolute; center;">
     <img src="imgs/Foto Evento Ferrari.jpeg"
          alt="Foto Ferrari"
          width="150"
@@ -41,6 +43,10 @@ I have always been passionate about marketing and communication field, especiall
          width="150"
          style="position: absolute; right: 70%;">
 </div>
+
+## My internship at Liu Jo
+I also did my 6-months curricular internship at Liu Jo, one of the most important Italian fashion companies in the premium sector. I worked in the Content & Image office 
+
 
 
 
