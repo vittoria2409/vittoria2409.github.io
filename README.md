@@ -11,7 +11,7 @@
 
 ## About me
 I am a MA student in **Corporate Communication** at *Università degli Studi di Milano*. I moved in the city in September, after my BA graduation in Language Mediation.
-<p align= "center"> <img src="c:\Users\vitto\OneDrive\Desktop\git\imgs\Foto Laurea.JPG" alt="La mia foto" width="200">
+<p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="200">
 </p> 
 
 
