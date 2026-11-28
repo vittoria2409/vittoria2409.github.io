@@ -1,7 +1,7 @@
 
 <div>
 <p align="center">
-<strong>MA Corporate Communication Student**</strong>
+<strong>MA Corporate Communication Student</strong>
 </p>
 </div>
 
@@ -35,8 +35,11 @@ I have always been passionate about marketing and communication field, especiall
     <img src="imgs/Foto Evento Ferrari.jpeg"
          alt="Foto Ferrari"
          width="150"
-         style="position: absolute; center: 50%; transform: translateX(-50%);">
-
+         style="position: absolute; center: 60%; transform: translateX(-50%);">
+    <img src="imgs/Foto BKT.jpeg"
+         alt= "Foto Bkt"
+         width="150"
+         style="position: absolute; right: 70%;">
 </div>
 
 
