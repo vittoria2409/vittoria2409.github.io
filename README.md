@@ -1,5 +1,9 @@
 
-<p align= "center" **MA Communication Student**></p>
+<div>
+<p align="center">
+**MA Corporate Communication Student**
+</p>
+</div>
 
 
 
