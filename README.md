@@ -21,7 +21,7 @@
  I am a MA student in **Corporate Communication** at *Università degli Studi di Milano*. I moved in the city in September, after my BA graduation in Language Mediation and a specific major in Marketing and Communication.  
 
 My thesis, entitled *L'evoluzione del marketing generazionale: strategie di comunicazione e riposizionamento dei marchi. Il caso Liu Jo.*, explores how the differences in generations lead to a continous evolution in the communication of brands and companies, emphasizing the way in which social changes affects marketing, trends and advertising.  
-<p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="150">
+<p align= "center"> <img src="imgs/Foto Laurea.JPG" alt="La mia foto" width="350">
 </p> 
 
 ## My professional experience 
